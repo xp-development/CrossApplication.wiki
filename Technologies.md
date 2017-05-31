@@ -1,0 +1,4 @@
+- .NET Framework 4.5.2
+- Xamarin.Android
+- Xamarin.iOS
+- Xamarin.UWP
