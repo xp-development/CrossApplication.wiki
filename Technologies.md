@@ -1,5 +1,5 @@
-- .NET Standard 2.0 ?
-- .NET Framework 4.5.2 ?
+- .NET Standard 2.0
+- .NET Framework 4.6.1
 - Xamarin.Android
 - Xamarin.iOS
 - Xamarin.UWP
